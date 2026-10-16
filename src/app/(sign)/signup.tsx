@@ -46,8 +46,8 @@ type TouchedFields = {
 // - iOS simulator and Expo Web: localhost correctly reaches your host machine.
 const API_BASE_URL =
   Platform.OS === "android"
-    ? "https://kayorabackend-production.up.railway.app"
-    : "https://kayorabackend-production.up.railway.app";
+    ? "https://kayorabackend-production-f817.up.railway.app"
+    : "https://kayorabackend-production-f817.up.railway.app";
 
 export default function SignupScreen() {
   const [profileImageUri, setProfileImageUri] = useState<string | null>(null);

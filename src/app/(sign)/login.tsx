@@ -1,19 +1,19 @@
 import { router } from "expo-router";
 import React, { useCallback, useRef, useState } from "react";
 import {
-    KeyboardAvoidingView,
-    Platform,
-    ScrollView,
-    StyleSheet,
-    Text,
-    View,
+  KeyboardAvoidingView,
+  Platform,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
 } from "react-native";
 import Animated, {
-    Easing as ReanimatedEasing,
-    useAnimatedStyle,
-    useSharedValue,
-    withDelay,
-    withTiming,
+  Easing as ReanimatedEasing,
+  useAnimatedStyle,
+  useSharedValue,
+  withDelay,
+  withTiming,
 } from "react-native-reanimated";
 import { SafeAreaView } from "react-native-safe-area-context";
 
@@ -28,8 +28,8 @@ import { saveUserProfile } from "@/services/storage";
 
 const API_BASE_URL =
   Platform.OS === "android"
-    ? "https://kayorabackend-production.up.railway.app"
-    : "https://kayorabackend-production.up.railway.app";
+    ? "https://kayorabackend-production-f817.up.railway.app"
+    : "https://kayorabackend-production-f817.up.railway.app";
 
 export default function LoginScreen() {
   const [identifier, setIdentifier] = useState("");

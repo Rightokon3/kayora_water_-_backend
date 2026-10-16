@@ -34,7 +34,7 @@ import { deleteAllUserData, getUserProfile } from "@/services/storage";
 
 type ThemeColors = ReturnType<typeof useTheme>["colors"];
 
-const API_BASE_URL = "https://kayorabackend-production.up.railway.app";
+const API_BASE_URL = "https://kayorabackend-production-f817.up.railway.app";
 
 const DELETE_REASONS = [
   "I no longer use Kayora.",

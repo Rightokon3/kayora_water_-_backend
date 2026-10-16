@@ -47,8 +47,8 @@ const C = {
 
 const API_BASE_URL =
   Platform.OS === "android"
-    ? "https://kayorabackend-production.up.railway.app"
-    : "https://kayorabackend-production.up.railway.app";
+    ? "https://kayorabackend-production-f817.up.railway.app"
+    : "https://kayorabackend-production-f817.up.railway.app";
 
 interface UsedFor {
   title: string;

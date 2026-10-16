@@ -50,8 +50,8 @@ const LABEL_OPTIONS: AddressLabelType[] = [
 ];
 const API_BASE_URL =
   Platform.OS === "android"
-    ? "https://kayorabackend-production.up.railway.app"
-    : "https://kayorabackend-production.up.railway.app";
+    ? "https://kayorabackend-production-f817.up.railway.app"
+    : "https://kayorabackend-production-f817.up.railway.app";
 
 function generateId(): string {
   return `addr_${Date.now()}_${Math.floor(Math.random() * 100000)}`;

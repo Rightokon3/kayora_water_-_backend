@@ -18,31 +18,31 @@
 import { Ionicons } from "@expo/vector-icons";
 import { router } from "expo-router";
 import React, {
-  useCallback,
-  useEffect,
-  useMemo,
-  useRef,
-  useState,
+    useCallback,
+    useEffect,
+    useMemo,
+    useRef,
+    useState,
 } from "react";
 import {
-  KeyboardAvoidingView,
-  Linking,
-  Modal,
-  Platform,
-  Pressable,
-  ScrollView,
-  StyleSheet,
-  Text,
-  TextInput,
-  View,
+    KeyboardAvoidingView,
+    Linking,
+    Modal,
+    Platform,
+    Pressable,
+    ScrollView,
+    StyleSheet,
+    Text,
+    TextInput,
+    View,
 } from "react-native";
 import Animated, {
-  Easing as ReanimatedEasing,
-  useAnimatedStyle,
-  useSharedValue,
-  withDelay,
-  withSpring,
-  withTiming,
+    Easing as ReanimatedEasing,
+    useAnimatedStyle,
+    useSharedValue,
+    withDelay,
+    withSpring,
+    withTiming,
 } from "react-native-reanimated";
 import { SafeAreaView } from "react-native-safe-area-context";
 
@@ -57,7 +57,7 @@ import { validateEmail, validatePhone } from "../../utils/validation";
 // Constants
 // ---------------------------------------------------------------------------
 
-const API_BASE_URL = "https://kayorabackend-production.up.railway.app";
+const API_BASE_URL = "https://kayorabackend-production-f817.up.railway.app";
 const KAYORA_PHONE = "0904 078 9918";
 const KAYORA_EMAIL = "info@kaybibeverage.com";
 const KAYORA_LAT = 4.6486423;
