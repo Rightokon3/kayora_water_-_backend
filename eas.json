@@ -6,25 +6,16 @@
   "build": {
     "development": {
       "developmentClient": true,
-      "distribution": "internal",
-      "env": {
-        "EXPO_PUBLIC_API_URL": "https://kayorabackend-production-f817.up.railway.app/api"
-      }
+      "distribution": "internal"
     },
     "preview": {
       "distribution": "internal",
       "android": {
         "buildType": "apk"
-      },
-      "env": {
-        "EXPO_PUBLIC_API_URL": "https://kayorabackend-production-f817.up.railway.app/api"
       }
     },
     "production": {
-      "autoIncrement": true,
-      "env": {
-        "EXPO_PUBLIC_API_URL": "https://kayorabackend-production-f817.up.railway.app/api"
-      }
+      "autoIncrement": true
     }
   },
   "submit": {

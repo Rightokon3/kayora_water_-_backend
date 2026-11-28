@@ -29,12 +29,11 @@ import { SafeAreaView } from "react-native-safe-area-context";
 
 import { AnimatedToast, AnimatedToastRef } from "@/components/AnimatedToast";
 import { BottomTabBar } from "@/components/BottomTabBar";
+import { API_BASE_URL } from "@/constants/api";
 import { useTheme } from "@/hooks/useTheme";
 import { deleteAllUserData, getUserProfile } from "@/services/storage";
 
 type ThemeColors = ReturnType<typeof useTheme>["colors"];
-
-const API_BASE_URL = "https://kayorabackend-production-f817.up.railway.app";
 
 const DELETE_REASONS = [
   "I no longer use Kayora.",

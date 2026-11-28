@@ -22,6 +22,7 @@ import { AuthInput } from "@/components/AuthInput";
 import { PasswordInput } from "@/components/PasswordInput";
 import { PrimaryButton } from "@/components/PrimaryButton";
 import { ProfileImagePicker } from "@/components/ProfileImagePicker";
+import { API_BASE_URL } from "@/constants/api";
 import { Colors } from "@/constants/colors";
 import { saveUserProfile } from "@/services/storage";
 import {
@@ -39,15 +40,6 @@ type TouchedFields = {
   password: boolean;
   repeatPassword: boolean;
 };
-
-// Auto-detects local host endpoint based on your emulator/browser environment.
-// - Android emulator: 127.0.0.1 points at the emulator itself, not your host
-//   machine, so it must use the special 10.0.2.2 alias instead.
-// - iOS simulator and Expo Web: localhost correctly reaches your host machine.
-const API_BASE_URL =
-  Platform.OS === "android"
-    ? "https://kayorabackend-production-f817.up.railway.app"
-    : "https://kayorabackend-production-f817.up.railway.app";
 
 export default function SignupScreen() {
   const [profileImageUri, setProfileImageUri] = useState<string | null>(null);

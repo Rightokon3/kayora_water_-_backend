@@ -10,7 +10,16 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npm install
    ```
 
-2. Start the app
+2. Set the API endpoint in the root `.env` file:
+
+   ```bash
+   EXPO_PUBLIC_API_URL=https://your-backend.example.com
+   ```
+
+   Use your API's base URL without a trailing slash or `/api`. This URL is embedded in the app
+   bundle, so do not put secrets in `EXPO_PUBLIC_` variables.
+
+3. Start the app
 
    ```bash
    npx expo start

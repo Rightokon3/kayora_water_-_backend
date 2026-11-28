@@ -5,7 +5,6 @@ import React, { useCallback, useEffect, useState } from "react";
 import {
     ActivityIndicator,
     FlatList,
-    Platform,
     Pressable,
     StyleSheet,
     Text,
@@ -23,6 +22,7 @@ import Animated, {
 } from "react-native-reanimated";
 import { SafeAreaView } from "react-native-safe-area-context";
 
+import { API_BASE_URL } from "@/constants/api";
 import { ThemeMode, useTheme } from "@/hooks/useTheme";
 import { getUserProfile, UserProfile } from "@/services/storage";
 import { Product } from "./Product";
@@ -42,11 +42,6 @@ const TABS: TabConfig[] = [
   { key: "settings", label: "Settings", icon: "settings", route: "/settings" },
   { key: "cart", label: "My Cart", icon: "cart", route: "/my-cart" },
 ];
-
-const API_BASE_URL =
-  Platform.OS === "android"
-    ? "https://kayorabackend-production-f817.up.railway.app"
-    : "https://kayorabackend-production-f817.up.railway.app";
 
 function getColumnCount(width: number): number {
   if (width >= 1024) return 4;

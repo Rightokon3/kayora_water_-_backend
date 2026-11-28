@@ -11,7 +11,6 @@ import React, {
 import {
     ActivityIndicator,
     FlatList,
-    Platform,
     Pressable,
     RefreshControl,
     StyleSheet,
@@ -31,6 +30,7 @@ import Animated, {
 import { SafeAreaView } from "react-native-safe-area-context";
 
 import { AnimatedToast, AnimatedToastRef } from "@/components/AnimatedToast";
+import { API_BASE_URL } from "@/constants/api";
 import { Product } from "@/constants/products";
 import { useTheme } from "@/hooks/useTheme";
 import { addToCart, getUserProfile } from "@/services/storage";
@@ -53,11 +53,6 @@ const FILTER_CHIPS: FilterChipKey[] = [
   "Newest",
   "Popular",
 ];
-const API_BASE_URL =
-  Platform.OS === "android"
-    ? "https://kayorabackend-production-f817.up.railway.app"
-    : "https://kayorabackend-production-f817.up.railway.app";
-
 function getColumnCount(width: number): number {
   if (width >= 1024) return 4;
   if (width >= 768) return 3;

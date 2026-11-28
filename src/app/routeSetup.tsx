@@ -3,7 +3,6 @@ import { router } from "expo-router";
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
     FlatList,
-    Platform,
     Pressable,
     StyleSheet,
     Text,
@@ -31,6 +30,7 @@ import {
     AddressSuggestion,
     SavedAddress,
 } from "@/types/location";
+import { API_BASE_URL } from "@/constants/api";
 
 // IMPORT UPDATED STORAGE LAYOUT
 import {
@@ -48,11 +48,6 @@ const LABEL_OPTIONS: AddressLabelType[] = [
   "Shop",
   "Custom",
 ];
-const API_BASE_URL =
-  Platform.OS === "android"
-    ? "https://kayorabackend-production-f817.up.railway.app"
-    : "https://kayorabackend-production-f817.up.railway.app";
-
 function generateId(): string {
   return `addr_${Date.now()}_${Math.floor(Math.random() * 100000)}`;
 }

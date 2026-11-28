@@ -4,7 +4,6 @@ import { useLocalSearchParams, useRouter } from "expo-router";
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import {
     ActivityIndicator,
-    Platform,
     Pressable,
     ScrollView,
     StatusBar,
@@ -26,6 +25,7 @@ import Animated, {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 // Import local service layout utilities
+import { API_BASE_URL } from "@/constants/api";
 import { addToCart, getUserProfile } from "@/services/storage";
 
 const C = {
@@ -44,11 +44,6 @@ const C = {
   darkText: "#F9FAFB",
   darkSub: "#9CA3AF",
 };
-
-const API_BASE_URL =
-  Platform.OS === "android"
-    ? "https://kayorabackend-production-f817.up.railway.app"
-    : "https://kayorabackend-production-f817.up.railway.app";
 
 interface UsedFor {
   title: string;

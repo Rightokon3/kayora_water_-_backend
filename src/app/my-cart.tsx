@@ -33,12 +33,11 @@ import { SafeAreaView } from "react-native-safe-area-context";
 
 import { AnimatedToast, AnimatedToastRef } from "@/components/AnimatedToast";
 import { BottomTabBar } from "@/components/BottomTabBar";
+import { API_BASE_URL } from "@/constants/api";
 import { Product, getProductById } from "@/constants/products";
 import { useTheme } from "@/hooks/useTheme";
 import { getUserProfile } from "@/services/storage";
 import { SavedAddress } from "@/types/location";
-
-const API_BASE_URL = "https://kayorabackend-production-f817.up.railway.app";
 
 // ─── LOCAL TYPES REPLACING THE BROKEN STORAGE IMPORTS ───
 export type CartItem = {

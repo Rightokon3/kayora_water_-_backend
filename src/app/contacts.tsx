@@ -49,6 +49,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { AnimatedToast, AnimatedToastRef } from "@/components/AnimatedToast";
 import { BottomTabBar } from "@/components/BottomTabBar";
 import { StaticMap } from "@/components/StaticMap";
+import { API_BASE_URL } from "@/constants/api";
 import { useTheme } from "@/hooks/useTheme";
 import { BusinessType, getUserProfile } from "@/services/storage";
 import { validateEmail, validatePhone } from "../../utils/validation";
@@ -57,7 +58,6 @@ import { validateEmail, validatePhone } from "../../utils/validation";
 // Constants
 // ---------------------------------------------------------------------------
 
-const API_BASE_URL = "https://kayorabackend-production-f817.up.railway.app";
 const KAYORA_PHONE = "0904 078 9918";
 const KAYORA_EMAIL = "info@kaybibeverage.com";
 const KAYORA_LAT = 4.6486423;

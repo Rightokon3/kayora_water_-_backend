@@ -21,15 +21,11 @@ import { AnimatedToast, AnimatedToastRef } from "@/components/AnimatedToast";
 import { AuthInput } from "@/components/AuthInput";
 import { PasswordInput } from "@/components/PasswordInput";
 import { PrimaryButton } from "@/components/PrimaryButton";
+import { API_BASE_URL } from "@/constants/api";
 import { Colors } from "@/constants/colors";
 import { validateLoginForm } from "../../../utils/validation";
 
 import { saveUserProfile } from "@/services/storage";
-
-const API_BASE_URL =
-  Platform.OS === "android"
-    ? "https://kayorabackend-production-f817.up.railway.app"
-    : "https://kayorabackend-production-f817.up.railway.app";
 
 export default function LoginScreen() {
   const [identifier, setIdentifier] = useState("");
